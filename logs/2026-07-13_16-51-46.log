@@ -1,0 +1,1 @@
+[2026-07-13 16:51:46.530] [error] [CBoard] Failed to open serial: IO Exception (2): No such file or directory, file /home/rm/Desktop/sp_vision1/io/serial/src/impl/unix.cc, line 151.

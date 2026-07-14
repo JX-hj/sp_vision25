@@ -1,0 +1,13 @@
+[2026-07-13 18:24:34.351] [info] [Gimbal] Opened serial /dev/gimbal @ 115200 baud (protocol: SP+CRC16)
+[2026-07-13 18:24:34.351] [info] [Gimbal] read_thread started.
+[2026-07-13 18:24:34.351] [info] [Gimbal] First q received.
+[2026-07-13 18:24:34.353] [info] HikRobot's daemon thread started.
+[2026-07-13 18:24:35.581] [info] HikRobot's capture thread started.
+[2026-07-13 18:27:18.845] [debug] [Target] r=0.045, l=0.000
+[2026-07-13 18:27:18.845] [debug] [Tracker] Target diverged!
+[2026-07-13 18:27:29.555] [debug] [Target] r=0.502, l=0.000
+[2026-07-13 18:27:29.555] [debug] [Tracker] Target diverged!
+[2026-07-13 18:27:41.931] [info] HikRobot's capture thread stopped.
+[2026-07-13 18:27:43.844] [info] HikRobot's daemon thread stopped.
+[2026-07-13 18:27:43.845] [info] HikRobot destructed.
+[2026-07-13 18:27:43.865] [info] [Gimbal] read_thread stopped.

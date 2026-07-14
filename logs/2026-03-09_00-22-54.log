@@ -1,0 +1,2 @@
+[2026-03-09 00:22:54.209] [info] [Gimbal] Opened serial /dev/ttyACM0 @ 328125 baud (protocol: SP+CRC16)
+[2026-03-09 00:22:54.209] [info] [Gimbal] read_thread started.

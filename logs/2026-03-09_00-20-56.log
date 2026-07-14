@@ -1,0 +1,659 @@
+[2026-03-09 00:20:56.081] [info] HikRobot's daemon thread started.
+[2026-03-09 00:20:56.091] [warning] Not found camera!
+[2026-03-09 00:20:56.191] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:20:56.191] [warning] Unable to open usb!
+[2026-03-09 00:20:56.191] [warning] Not found camera!
+[2026-03-09 00:20:56.291] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:20:56.292] [warning] Unable to open usb!
+[2026-03-09 00:20:56.292] [warning] Not found camera!
+[2026-03-09 00:20:56.392] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:20:56.392] [warning] Unable to open usb!
+[2026-03-09 00:20:56.392] [warning] Not found camera!
+[2026-03-09 00:20:56.492] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:20:56.492] [warning] Unable to open usb!
+[2026-03-09 00:20:56.492] [warning] Not found camera!
+[2026-03-09 00:20:56.592] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:20:56.592] [warning] Unable to open usb!
+[2026-03-09 00:20:56.593] [warning] Not found camera!
+[2026-03-09 00:20:56.693] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:20:56.693] [warning] Unable to open usb!
+[2026-03-09 00:20:56.693] [warning] Not found camera!
+[2026-03-09 00:20:56.793] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:20:56.793] [warning] Unable to open usb!
+[2026-03-09 00:20:56.793] [warning] Not found camera!
+[2026-03-09 00:20:56.893] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:20:56.893] [warning] Unable to open usb!
+[2026-03-09 00:20:56.893] [warning] Not found camera!
+[2026-03-09 00:20:56.993] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:20:56.994] [warning] Unable to open usb!
+[2026-03-09 00:20:56.994] [warning] Not found camera!
+[2026-03-09 00:20:57.094] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:20:57.094] [warning] Unable to open usb!
+[2026-03-09 00:20:57.094] [warning] Not found camera!
+[2026-03-09 00:20:57.194] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:20:57.194] [warning] Unable to open usb!
+[2026-03-09 00:20:57.194] [warning] Not found camera!
+[2026-03-09 00:20:57.294] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:20:57.295] [warning] Unable to open usb!
+[2026-03-09 00:20:57.295] [warning] Not found camera!
+[2026-03-09 00:20:57.395] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:20:57.395] [warning] Unable to open usb!
+[2026-03-09 00:20:57.395] [warning] Not found camera!
+[2026-03-09 00:20:57.495] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:20:57.495] [warning] Unable to open usb!
+[2026-03-09 00:20:57.495] [warning] Not found camera!
+[2026-03-09 00:20:57.595] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:20:57.595] [warning] Unable to open usb!
+[2026-03-09 00:20:57.595] [warning] Not found camera!
+[2026-03-09 00:20:57.696] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:20:57.696] [warning] Unable to open usb!
+[2026-03-09 00:20:57.696] [warning] Not found camera!
+[2026-03-09 00:20:57.796] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:20:57.796] [warning] Unable to open usb!
+[2026-03-09 00:20:57.796] [warning] Not found camera!
+[2026-03-09 00:20:57.896] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:20:57.896] [warning] Unable to open usb!
+[2026-03-09 00:20:57.896] [warning] Not found camera!
+[2026-03-09 00:20:57.996] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:20:57.996] [warning] Unable to open usb!
+[2026-03-09 00:20:57.996] [warning] Not found camera!
+[2026-03-09 00:20:58.097] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:20:58.097] [warning] Unable to open usb!
+[2026-03-09 00:20:58.097] [warning] Not found camera!
+[2026-03-09 00:20:58.197] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:20:58.197] [warning] Unable to open usb!
+[2026-03-09 00:20:58.197] [warning] Not found camera!
+[2026-03-09 00:20:58.297] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:20:58.297] [warning] Unable to open usb!
+[2026-03-09 00:20:58.297] [warning] Not found camera!
+[2026-03-09 00:20:58.397] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:20:58.398] [warning] Unable to open usb!
+[2026-03-09 00:20:58.398] [warning] Not found camera!
+[2026-03-09 00:20:58.498] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:20:58.498] [warning] Unable to open usb!
+[2026-03-09 00:20:58.498] [warning] Not found camera!
+[2026-03-09 00:20:58.598] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:20:58.598] [warning] Unable to open usb!
+[2026-03-09 00:20:58.598] [warning] Not found camera!
+[2026-03-09 00:20:58.698] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:20:58.698] [warning] Unable to open usb!
+[2026-03-09 00:20:58.698] [warning] Not found camera!
+[2026-03-09 00:20:58.799] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:20:58.799] [warning] Unable to open usb!
+[2026-03-09 00:20:58.799] [warning] Not found camera!
+[2026-03-09 00:20:58.899] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:20:58.899] [warning] Unable to open usb!
+[2026-03-09 00:20:58.899] [warning] Not found camera!
+[2026-03-09 00:20:58.999] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:20:58.999] [warning] Unable to open usb!
+[2026-03-09 00:20:58.999] [warning] Not found camera!
+[2026-03-09 00:20:59.099] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:20:59.099] [warning] Unable to open usb!
+[2026-03-09 00:20:59.099] [warning] Not found camera!
+[2026-03-09 00:20:59.200] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:20:59.200] [warning] Unable to open usb!
+[2026-03-09 00:20:59.200] [warning] Not found camera!
+[2026-03-09 00:20:59.300] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:20:59.300] [warning] Unable to open usb!
+[2026-03-09 00:20:59.300] [warning] Not found camera!
+[2026-03-09 00:20:59.400] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:20:59.400] [warning] Unable to open usb!
+[2026-03-09 00:20:59.400] [warning] Not found camera!
+[2026-03-09 00:20:59.500] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:20:59.501] [warning] Unable to open usb!
+[2026-03-09 00:20:59.501] [warning] Not found camera!
+[2026-03-09 00:20:59.601] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:20:59.601] [warning] Unable to open usb!
+[2026-03-09 00:20:59.601] [warning] Not found camera!
+[2026-03-09 00:20:59.701] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:20:59.701] [warning] Unable to open usb!
+[2026-03-09 00:20:59.701] [warning] Not found camera!
+[2026-03-09 00:20:59.801] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:20:59.801] [warning] Unable to open usb!
+[2026-03-09 00:20:59.801] [warning] Not found camera!
+[2026-03-09 00:20:59.902] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:20:59.902] [warning] Unable to open usb!
+[2026-03-09 00:20:59.902] [warning] Not found camera!
+[2026-03-09 00:21:00.002] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:00.002] [warning] Unable to open usb!
+[2026-03-09 00:21:00.002] [warning] Not found camera!
+[2026-03-09 00:21:00.102] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:00.102] [warning] Unable to open usb!
+[2026-03-09 00:21:00.102] [warning] Not found camera!
+[2026-03-09 00:21:00.202] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:00.203] [warning] Unable to open usb!
+[2026-03-09 00:21:00.203] [warning] Not found camera!
+[2026-03-09 00:21:00.303] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:00.303] [warning] Unable to open usb!
+[2026-03-09 00:21:00.303] [warning] Not found camera!
+[2026-03-09 00:21:00.403] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:00.403] [warning] Unable to open usb!
+[2026-03-09 00:21:00.403] [warning] Not found camera!
+[2026-03-09 00:21:00.503] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:00.503] [warning] Unable to open usb!
+[2026-03-09 00:21:00.503] [warning] Not found camera!
+[2026-03-09 00:21:00.604] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:00.604] [warning] Unable to open usb!
+[2026-03-09 00:21:00.604] [warning] Not found camera!
+[2026-03-09 00:21:00.704] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:00.704] [warning] Unable to open usb!
+[2026-03-09 00:21:00.704] [warning] Not found camera!
+[2026-03-09 00:21:00.804] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:00.804] [warning] Unable to open usb!
+[2026-03-09 00:21:00.804] [warning] Not found camera!
+[2026-03-09 00:21:00.904] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:00.905] [warning] Unable to open usb!
+[2026-03-09 00:21:00.905] [warning] Not found camera!
+[2026-03-09 00:21:01.005] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:01.005] [warning] Unable to open usb!
+[2026-03-09 00:21:01.005] [warning] Not found camera!
+[2026-03-09 00:21:01.105] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:01.105] [warning] Unable to open usb!
+[2026-03-09 00:21:01.105] [warning] Not found camera!
+[2026-03-09 00:21:01.205] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:01.206] [warning] Unable to open usb!
+[2026-03-09 00:21:01.206] [warning] Not found camera!
+[2026-03-09 00:21:01.306] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:01.306] [warning] Unable to open usb!
+[2026-03-09 00:21:01.306] [warning] Not found camera!
+[2026-03-09 00:21:01.406] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:01.406] [warning] Unable to open usb!
+[2026-03-09 00:21:01.406] [warning] Not found camera!
+[2026-03-09 00:21:01.506] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:01.506] [warning] Unable to open usb!
+[2026-03-09 00:21:01.507] [warning] Not found camera!
+[2026-03-09 00:21:01.607] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:01.607] [warning] Unable to open usb!
+[2026-03-09 00:21:01.607] [warning] Not found camera!
+[2026-03-09 00:21:01.707] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:01.707] [warning] Unable to open usb!
+[2026-03-09 00:21:01.707] [warning] Not found camera!
+[2026-03-09 00:21:01.807] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:01.807] [warning] Unable to open usb!
+[2026-03-09 00:21:01.807] [warning] Not found camera!
+[2026-03-09 00:21:01.908] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:01.908] [warning] Unable to open usb!
+[2026-03-09 00:21:01.908] [warning] Not found camera!
+[2026-03-09 00:21:02.008] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:02.008] [warning] Unable to open usb!
+[2026-03-09 00:21:02.008] [warning] Not found camera!
+[2026-03-09 00:21:02.108] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:02.108] [warning] Unable to open usb!
+[2026-03-09 00:21:02.108] [warning] Not found camera!
+[2026-03-09 00:21:02.208] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:02.208] [warning] Unable to open usb!
+[2026-03-09 00:21:02.208] [warning] Not found camera!
+[2026-03-09 00:21:02.309] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:02.309] [warning] Unable to open usb!
+[2026-03-09 00:21:02.309] [warning] Not found camera!
+[2026-03-09 00:21:02.409] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:02.409] [warning] Unable to open usb!
+[2026-03-09 00:21:02.409] [warning] Not found camera!
+[2026-03-09 00:21:02.509] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:02.509] [warning] Unable to open usb!
+[2026-03-09 00:21:02.509] [warning] Not found camera!
+[2026-03-09 00:21:02.609] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:02.609] [warning] Unable to open usb!
+[2026-03-09 00:21:02.609] [warning] Not found camera!
+[2026-03-09 00:21:02.710] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:02.710] [warning] Unable to open usb!
+[2026-03-09 00:21:02.710] [warning] Not found camera!
+[2026-03-09 00:21:02.810] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:02.810] [warning] Unable to open usb!
+[2026-03-09 00:21:02.810] [warning] Not found camera!
+[2026-03-09 00:21:02.910] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:02.910] [warning] Unable to open usb!
+[2026-03-09 00:21:02.910] [warning] Not found camera!
+[2026-03-09 00:21:03.010] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:03.010] [warning] Unable to open usb!
+[2026-03-09 00:21:03.011] [warning] Not found camera!
+[2026-03-09 00:21:03.111] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:03.111] [warning] Unable to open usb!
+[2026-03-09 00:21:03.111] [warning] Not found camera!
+[2026-03-09 00:21:03.211] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:03.211] [warning] Unable to open usb!
+[2026-03-09 00:21:03.211] [warning] Not found camera!
+[2026-03-09 00:21:03.311] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:03.311] [warning] Unable to open usb!
+[2026-03-09 00:21:03.311] [warning] Not found camera!
+[2026-03-09 00:21:03.411] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:03.411] [warning] Unable to open usb!
+[2026-03-09 00:21:03.412] [warning] Not found camera!
+[2026-03-09 00:21:03.512] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:03.512] [warning] Unable to open usb!
+[2026-03-09 00:21:03.512] [warning] Not found camera!
+[2026-03-09 00:21:03.612] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:03.612] [warning] Unable to open usb!
+[2026-03-09 00:21:03.612] [warning] Not found camera!
+[2026-03-09 00:21:03.712] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:03.712] [warning] Unable to open usb!
+[2026-03-09 00:21:03.712] [warning] Not found camera!
+[2026-03-09 00:21:03.812] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:03.813] [warning] Unable to open usb!
+[2026-03-09 00:21:03.813] [warning] Not found camera!
+[2026-03-09 00:21:03.913] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:03.913] [warning] Unable to open usb!
+[2026-03-09 00:21:03.913] [warning] Not found camera!
+[2026-03-09 00:21:04.013] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:04.013] [warning] Unable to open usb!
+[2026-03-09 00:21:04.013] [warning] Not found camera!
+[2026-03-09 00:21:04.113] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:04.113] [warning] Unable to open usb!
+[2026-03-09 00:21:04.113] [warning] Not found camera!
+[2026-03-09 00:21:04.214] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:04.214] [warning] Unable to open usb!
+[2026-03-09 00:21:04.214] [warning] Not found camera!
+[2026-03-09 00:21:04.314] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:04.314] [warning] Unable to open usb!
+[2026-03-09 00:21:04.314] [warning] Not found camera!
+[2026-03-09 00:21:04.414] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:04.414] [warning] Unable to open usb!
+[2026-03-09 00:21:04.414] [warning] Not found camera!
+[2026-03-09 00:21:04.514] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:04.514] [warning] Unable to open usb!
+[2026-03-09 00:21:04.514] [warning] Not found camera!
+[2026-03-09 00:21:04.615] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:04.615] [warning] Unable to open usb!
+[2026-03-09 00:21:04.615] [warning] Not found camera!
+[2026-03-09 00:21:04.715] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:04.715] [warning] Unable to open usb!
+[2026-03-09 00:21:04.715] [warning] Not found camera!
+[2026-03-09 00:21:04.815] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:04.815] [warning] Unable to open usb!
+[2026-03-09 00:21:04.815] [warning] Not found camera!
+[2026-03-09 00:21:04.916] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:04.916] [warning] Unable to open usb!
+[2026-03-09 00:21:04.916] [warning] Not found camera!
+[2026-03-09 00:21:05.016] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:05.016] [warning] Unable to open usb!
+[2026-03-09 00:21:05.016] [warning] Not found camera!
+[2026-03-09 00:21:05.116] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:05.116] [warning] Unable to open usb!
+[2026-03-09 00:21:05.116] [warning] Not found camera!
+[2026-03-09 00:21:05.216] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:05.217] [warning] Unable to open usb!
+[2026-03-09 00:21:05.217] [warning] Not found camera!
+[2026-03-09 00:21:05.317] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:05.317] [warning] Unable to open usb!
+[2026-03-09 00:21:05.317] [warning] Not found camera!
+[2026-03-09 00:21:05.417] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:05.417] [warning] Unable to open usb!
+[2026-03-09 00:21:05.417] [warning] Not found camera!
+[2026-03-09 00:21:05.517] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:05.517] [warning] Unable to open usb!
+[2026-03-09 00:21:05.517] [warning] Not found camera!
+[2026-03-09 00:21:05.617] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:05.618] [warning] Unable to open usb!
+[2026-03-09 00:21:05.618] [warning] Not found camera!
+[2026-03-09 00:21:05.718] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:05.718] [warning] Unable to open usb!
+[2026-03-09 00:21:05.718] [warning] Not found camera!
+[2026-03-09 00:21:05.818] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:05.818] [warning] Unable to open usb!
+[2026-03-09 00:21:05.818] [warning] Not found camera!
+[2026-03-09 00:21:05.918] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:05.918] [warning] Unable to open usb!
+[2026-03-09 00:21:05.919] [warning] Not found camera!
+[2026-03-09 00:21:06.019] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:06.019] [warning] Unable to open usb!
+[2026-03-09 00:21:06.019] [warning] Not found camera!
+[2026-03-09 00:21:06.119] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:06.119] [warning] Unable to open usb!
+[2026-03-09 00:21:06.119] [warning] Not found camera!
+[2026-03-09 00:21:06.219] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:06.219] [warning] Unable to open usb!
+[2026-03-09 00:21:06.219] [warning] Not found camera!
+[2026-03-09 00:21:06.319] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:06.319] [warning] Unable to open usb!
+[2026-03-09 00:21:06.319] [warning] Not found camera!
+[2026-03-09 00:21:06.420] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:06.420] [warning] Unable to open usb!
+[2026-03-09 00:21:06.420] [warning] Not found camera!
+[2026-03-09 00:21:06.520] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:06.520] [warning] Unable to open usb!
+[2026-03-09 00:21:06.520] [warning] Not found camera!
+[2026-03-09 00:21:06.620] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:06.620] [warning] Unable to open usb!
+[2026-03-09 00:21:06.620] [warning] Not found camera!
+[2026-03-09 00:21:06.721] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:06.721] [warning] Unable to open usb!
+[2026-03-09 00:21:06.721] [warning] Not found camera!
+[2026-03-09 00:21:06.821] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:06.821] [warning] Unable to open usb!
+[2026-03-09 00:21:06.821] [warning] Not found camera!
+[2026-03-09 00:21:06.921] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:06.921] [warning] Unable to open usb!
+[2026-03-09 00:21:06.921] [warning] Not found camera!
+[2026-03-09 00:21:07.021] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:07.022] [warning] Unable to open usb!
+[2026-03-09 00:21:07.022] [warning] Not found camera!
+[2026-03-09 00:21:07.122] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:07.122] [warning] Unable to open usb!
+[2026-03-09 00:21:07.122] [warning] Not found camera!
+[2026-03-09 00:21:07.222] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:07.222] [warning] Unable to open usb!
+[2026-03-09 00:21:07.222] [warning] Not found camera!
+[2026-03-09 00:21:07.322] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:07.322] [warning] Unable to open usb!
+[2026-03-09 00:21:07.322] [warning] Not found camera!
+[2026-03-09 00:21:07.423] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:07.423] [warning] Unable to open usb!
+[2026-03-09 00:21:07.423] [warning] Not found camera!
+[2026-03-09 00:21:07.523] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:07.523] [warning] Unable to open usb!
+[2026-03-09 00:21:07.523] [warning] Not found camera!
+[2026-03-09 00:21:07.623] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:07.623] [warning] Unable to open usb!
+[2026-03-09 00:21:07.623] [warning] Not found camera!
+[2026-03-09 00:21:07.723] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:07.723] [warning] Unable to open usb!
+[2026-03-09 00:21:07.724] [warning] Not found camera!
+[2026-03-09 00:21:07.824] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:07.824] [warning] Unable to open usb!
+[2026-03-09 00:21:07.824] [warning] Not found camera!
+[2026-03-09 00:21:07.924] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:07.924] [warning] Unable to open usb!
+[2026-03-09 00:21:07.924] [warning] Not found camera!
+[2026-03-09 00:21:08.024] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:08.024] [warning] Unable to open usb!
+[2026-03-09 00:21:08.025] [warning] Not found camera!
+[2026-03-09 00:21:08.125] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:08.125] [warning] Unable to open usb!
+[2026-03-09 00:21:08.125] [warning] Not found camera!
+[2026-03-09 00:21:08.225] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:08.225] [warning] Unable to open usb!
+[2026-03-09 00:21:08.225] [warning] Not found camera!
+[2026-03-09 00:21:08.325] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:08.325] [warning] Unable to open usb!
+[2026-03-09 00:21:08.325] [warning] Not found camera!
+[2026-03-09 00:21:08.425] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:08.425] [warning] Unable to open usb!
+[2026-03-09 00:21:08.426] [warning] Not found camera!
+[2026-03-09 00:21:08.526] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:08.526] [warning] Unable to open usb!
+[2026-03-09 00:21:08.526] [warning] Not found camera!
+[2026-03-09 00:21:08.626] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:08.626] [warning] Unable to open usb!
+[2026-03-09 00:21:08.626] [warning] Not found camera!
+[2026-03-09 00:21:08.726] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:08.726] [warning] Unable to open usb!
+[2026-03-09 00:21:08.726] [warning] Not found camera!
+[2026-03-09 00:21:08.826] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:08.827] [warning] Unable to open usb!
+[2026-03-09 00:21:08.827] [warning] Not found camera!
+[2026-03-09 00:21:08.927] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:08.927] [warning] Unable to open usb!
+[2026-03-09 00:21:08.927] [warning] Not found camera!
+[2026-03-09 00:21:09.027] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:09.027] [warning] Unable to open usb!
+[2026-03-09 00:21:09.027] [warning] Not found camera!
+[2026-03-09 00:21:09.127] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:09.127] [warning] Unable to open usb!
+[2026-03-09 00:21:09.128] [warning] Not found camera!
+[2026-03-09 00:21:09.228] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:09.228] [warning] Unable to open usb!
+[2026-03-09 00:21:09.228] [warning] Not found camera!
+[2026-03-09 00:21:09.328] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:09.328] [warning] Unable to open usb!
+[2026-03-09 00:21:09.328] [warning] Not found camera!
+[2026-03-09 00:21:09.428] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:09.428] [warning] Unable to open usb!
+[2026-03-09 00:21:09.428] [warning] Not found camera!
+[2026-03-09 00:21:09.529] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:09.529] [warning] Unable to open usb!
+[2026-03-09 00:21:09.529] [warning] Not found camera!
+[2026-03-09 00:21:09.629] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:09.629] [warning] Unable to open usb!
+[2026-03-09 00:21:09.629] [warning] Not found camera!
+[2026-03-09 00:21:09.729] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:09.729] [warning] Unable to open usb!
+[2026-03-09 00:21:09.729] [warning] Not found camera!
+[2026-03-09 00:21:09.829] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:09.830] [warning] Unable to open usb!
+[2026-03-09 00:21:09.830] [warning] Not found camera!
+[2026-03-09 00:21:09.930] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:09.930] [warning] Unable to open usb!
+[2026-03-09 00:21:09.930] [warning] Not found camera!
+[2026-03-09 00:21:10.030] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:10.030] [warning] Unable to open usb!
+[2026-03-09 00:21:10.030] [warning] Not found camera!
+[2026-03-09 00:21:10.130] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:10.130] [warning] Unable to open usb!
+[2026-03-09 00:21:10.130] [warning] Not found camera!
+[2026-03-09 00:21:10.231] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:10.231] [warning] Unable to open usb!
+[2026-03-09 00:21:10.231] [warning] Not found camera!
+[2026-03-09 00:21:10.331] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:10.331] [warning] Unable to open usb!
+[2026-03-09 00:21:10.331] [warning] Not found camera!
+[2026-03-09 00:21:10.431] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:10.431] [warning] Unable to open usb!
+[2026-03-09 00:21:10.431] [warning] Not found camera!
+[2026-03-09 00:21:10.531] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:10.532] [warning] Unable to open usb!
+[2026-03-09 00:21:10.532] [warning] Not found camera!
+[2026-03-09 00:21:10.632] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:10.632] [warning] Unable to open usb!
+[2026-03-09 00:21:10.632] [warning] Not found camera!
+[2026-03-09 00:21:10.732] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:10.732] [warning] Unable to open usb!
+[2026-03-09 00:21:10.732] [warning] Not found camera!
+[2026-03-09 00:21:10.832] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:10.832] [warning] Unable to open usb!
+[2026-03-09 00:21:10.832] [warning] Not found camera!
+[2026-03-09 00:21:10.932] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:10.933] [warning] Unable to open usb!
+[2026-03-09 00:21:10.933] [warning] Not found camera!
+[2026-03-09 00:21:11.033] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:11.033] [warning] Unable to open usb!
+[2026-03-09 00:21:11.033] [warning] Not found camera!
+[2026-03-09 00:21:11.133] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:11.133] [warning] Unable to open usb!
+[2026-03-09 00:21:11.133] [warning] Not found camera!
+[2026-03-09 00:21:11.233] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:11.233] [warning] Unable to open usb!
+[2026-03-09 00:21:11.234] [warning] Not found camera!
+[2026-03-09 00:21:11.334] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:11.334] [warning] Unable to open usb!
+[2026-03-09 00:21:11.334] [warning] Not found camera!
+[2026-03-09 00:21:11.434] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:11.434] [warning] Unable to open usb!
+[2026-03-09 00:21:11.434] [warning] Not found camera!
+[2026-03-09 00:21:11.534] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:11.534] [warning] Unable to open usb!
+[2026-03-09 00:21:11.534] [warning] Not found camera!
+[2026-03-09 00:21:11.634] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:11.635] [warning] Unable to open usb!
+[2026-03-09 00:21:11.635] [warning] Not found camera!
+[2026-03-09 00:21:11.735] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:11.735] [warning] Unable to open usb!
+[2026-03-09 00:21:11.735] [warning] Not found camera!
+[2026-03-09 00:21:11.835] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:11.835] [warning] Unable to open usb!
+[2026-03-09 00:21:11.835] [warning] Not found camera!
+[2026-03-09 00:21:11.935] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:11.935] [warning] Unable to open usb!
+[2026-03-09 00:21:11.935] [warning] Not found camera!
+[2026-03-09 00:21:12.036] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:12.036] [warning] Unable to open usb!
+[2026-03-09 00:21:12.036] [warning] Not found camera!
+[2026-03-09 00:21:12.136] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:12.136] [warning] Unable to open usb!
+[2026-03-09 00:21:12.136] [warning] Not found camera!
+[2026-03-09 00:21:12.236] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:12.236] [warning] Unable to open usb!
+[2026-03-09 00:21:12.236] [warning] Not found camera!
+[2026-03-09 00:21:12.336] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:12.336] [warning] Unable to open usb!
+[2026-03-09 00:21:12.337] [warning] Not found camera!
+[2026-03-09 00:21:12.437] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:12.437] [warning] Unable to open usb!
+[2026-03-09 00:21:12.437] [warning] Not found camera!
+[2026-03-09 00:21:12.537] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:12.537] [warning] Unable to open usb!
+[2026-03-09 00:21:12.537] [warning] Not found camera!
+[2026-03-09 00:21:12.637] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:12.637] [warning] Unable to open usb!
+[2026-03-09 00:21:12.637] [warning] Not found camera!
+[2026-03-09 00:21:12.738] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:12.738] [warning] Unable to open usb!
+[2026-03-09 00:21:12.738] [warning] Not found camera!
+[2026-03-09 00:21:12.838] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:12.838] [warning] Unable to open usb!
+[2026-03-09 00:21:12.838] [warning] Not found camera!
+[2026-03-09 00:21:12.938] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:12.938] [warning] Unable to open usb!
+[2026-03-09 00:21:12.938] [warning] Not found camera!
+[2026-03-09 00:21:13.038] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:13.039] [warning] Unable to open usb!
+[2026-03-09 00:21:13.039] [warning] Not found camera!
+[2026-03-09 00:21:13.139] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:13.139] [warning] Unable to open usb!
+[2026-03-09 00:21:13.139] [warning] Not found camera!
+[2026-03-09 00:21:13.239] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:13.239] [warning] Unable to open usb!
+[2026-03-09 00:21:13.239] [warning] Not found camera!
+[2026-03-09 00:21:13.339] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:13.339] [warning] Unable to open usb!
+[2026-03-09 00:21:13.339] [warning] Not found camera!
+[2026-03-09 00:21:13.440] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:13.440] [warning] Unable to open usb!
+[2026-03-09 00:21:13.440] [warning] Not found camera!
+[2026-03-09 00:21:13.540] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:13.540] [warning] Unable to open usb!
+[2026-03-09 00:21:13.540] [warning] Not found camera!
+[2026-03-09 00:21:13.640] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:13.640] [warning] Unable to open usb!
+[2026-03-09 00:21:13.640] [warning] Not found camera!
+[2026-03-09 00:21:13.740] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:13.740] [warning] Unable to open usb!
+[2026-03-09 00:21:13.740] [warning] Not found camera!
+[2026-03-09 00:21:13.840] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:13.840] [warning] Unable to open usb!
+[2026-03-09 00:21:13.840] [warning] Not found camera!
+[2026-03-09 00:21:13.940] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:13.941] [warning] Unable to open usb!
+[2026-03-09 00:21:13.941] [warning] Not found camera!
+[2026-03-09 00:21:14.041] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:14.041] [warning] Unable to open usb!
+[2026-03-09 00:21:14.041] [warning] Not found camera!
+[2026-03-09 00:21:14.141] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:14.141] [warning] Unable to open usb!
+[2026-03-09 00:21:14.141] [warning] Not found camera!
+[2026-03-09 00:21:14.241] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:14.241] [warning] Unable to open usb!
+[2026-03-09 00:21:14.241] [warning] Not found camera!
+[2026-03-09 00:21:14.342] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:14.342] [warning] Unable to open usb!
+[2026-03-09 00:21:14.342] [warning] Not found camera!
+[2026-03-09 00:21:14.442] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:14.442] [warning] Unable to open usb!
+[2026-03-09 00:21:14.442] [warning] Not found camera!
+[2026-03-09 00:21:14.542] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:14.542] [warning] Unable to open usb!
+[2026-03-09 00:21:14.542] [warning] Not found camera!
+[2026-03-09 00:21:14.642] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:14.643] [warning] Unable to open usb!
+[2026-03-09 00:21:14.643] [warning] Not found camera!
+[2026-03-09 00:21:14.743] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:14.743] [warning] Unable to open usb!
+[2026-03-09 00:21:14.743] [warning] Not found camera!
+[2026-03-09 00:21:14.843] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:14.843] [warning] Unable to open usb!
+[2026-03-09 00:21:14.843] [warning] Not found camera!
+[2026-03-09 00:21:14.943] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:14.943] [warning] Unable to open usb!
+[2026-03-09 00:21:14.943] [warning] Not found camera!
+[2026-03-09 00:21:15.043] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:15.044] [warning] Unable to open usb!
+[2026-03-09 00:21:15.044] [warning] Not found camera!
+[2026-03-09 00:21:15.144] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:15.144] [warning] Unable to open usb!
+[2026-03-09 00:21:15.144] [warning] Not found camera!
+[2026-03-09 00:21:15.244] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:15.244] [warning] Unable to open usb!
+[2026-03-09 00:21:15.244] [warning] Not found camera!
+[2026-03-09 00:21:15.344] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:15.344] [warning] Unable to open usb!
+[2026-03-09 00:21:15.344] [warning] Not found camera!
+[2026-03-09 00:21:15.445] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:15.445] [warning] Unable to open usb!
+[2026-03-09 00:21:15.445] [warning] Not found camera!
+[2026-03-09 00:21:15.545] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:15.545] [warning] Unable to open usb!
+[2026-03-09 00:21:15.545] [warning] Not found camera!
+[2026-03-09 00:21:15.645] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:15.645] [warning] Unable to open usb!
+[2026-03-09 00:21:15.645] [warning] Not found camera!
+[2026-03-09 00:21:15.745] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:15.745] [warning] Unable to open usb!
+[2026-03-09 00:21:15.746] [warning] Not found camera!
+[2026-03-09 00:21:15.846] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:15.846] [warning] Unable to open usb!
+[2026-03-09 00:21:15.846] [warning] Not found camera!
+[2026-03-09 00:21:15.946] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:15.946] [warning] Unable to open usb!
+[2026-03-09 00:21:15.946] [warning] Not found camera!
+[2026-03-09 00:21:16.046] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:16.046] [warning] Unable to open usb!
+[2026-03-09 00:21:16.046] [warning] Not found camera!
+[2026-03-09 00:21:16.146] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:16.146] [warning] Unable to open usb!
+[2026-03-09 00:21:16.147] [warning] Not found camera!
+[2026-03-09 00:21:16.247] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:16.247] [warning] Unable to open usb!
+[2026-03-09 00:21:16.247] [warning] Not found camera!
+[2026-03-09 00:21:16.347] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:16.347] [warning] Unable to open usb!
+[2026-03-09 00:21:16.347] [warning] Not found camera!
+[2026-03-09 00:21:16.447] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:16.447] [warning] Unable to open usb!
+[2026-03-09 00:21:16.447] [warning] Not found camera!
+[2026-03-09 00:21:16.547] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:16.548] [warning] Unable to open usb!
+[2026-03-09 00:21:16.548] [warning] Not found camera!
+[2026-03-09 00:21:16.648] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:16.648] [warning] Unable to open usb!
+[2026-03-09 00:21:16.648] [warning] Not found camera!
+[2026-03-09 00:21:16.748] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:16.748] [warning] Unable to open usb!
+[2026-03-09 00:21:16.748] [warning] Not found camera!
+[2026-03-09 00:21:16.848] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:16.848] [warning] Unable to open usb!
+[2026-03-09 00:21:16.848] [warning] Not found camera!
+[2026-03-09 00:21:16.948] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:16.949] [warning] Unable to open usb!
+[2026-03-09 00:21:16.949] [warning] Not found camera!
+[2026-03-09 00:21:17.049] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:17.049] [warning] Unable to open usb!
+[2026-03-09 00:21:17.049] [warning] Not found camera!
+[2026-03-09 00:21:17.149] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:17.149] [warning] Unable to open usb!
+[2026-03-09 00:21:17.149] [warning] Not found camera!
+[2026-03-09 00:21:17.249] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:17.249] [warning] Unable to open usb!
+[2026-03-09 00:21:17.249] [warning] Not found camera!
+[2026-03-09 00:21:17.349] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:17.349] [warning] Unable to open usb!
+[2026-03-09 00:21:17.349] [warning] Not found camera!
+[2026-03-09 00:21:17.449] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:17.449] [warning] Unable to open usb!
+[2026-03-09 00:21:17.449] [warning] Not found camera!
+[2026-03-09 00:21:17.549] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:17.550] [warning] Unable to open usb!
+[2026-03-09 00:21:17.550] [warning] Not found camera!
+[2026-03-09 00:21:17.650] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:17.650] [warning] Unable to open usb!
+[2026-03-09 00:21:17.650] [warning] Not found camera!
+[2026-03-09 00:21:17.750] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:17.750] [warning] Unable to open usb!
+[2026-03-09 00:21:17.750] [warning] Not found camera!
+[2026-03-09 00:21:17.850] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:17.850] [warning] Unable to open usb!
+[2026-03-09 00:21:17.850] [warning] Not found camera!
+[2026-03-09 00:21:17.950] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:17.950] [warning] Unable to open usb!
+[2026-03-09 00:21:17.950] [warning] Not found camera!
+[2026-03-09 00:21:18.050] [warning] MV_CC_StopGrabbing failed: 0x80000000
+[2026-03-09 00:21:18.050] [warning] Unable to open usb!
+[2026-03-09 00:21:18.051] [warning] Not found camera!

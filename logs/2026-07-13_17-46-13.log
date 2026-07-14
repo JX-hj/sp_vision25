@@ -1,0 +1,4 @@
+[2026-07-13 17:46:13.187] [info] [Gimbal] Opened serial /dev/ttyACM0 @ 115200 baud (protocol: SP+CRC16)
+[2026-07-13 17:46:13.187] [info] [Gimbal] read_thread started.
+[2026-07-13 17:46:13.187] [info] [Gimbal] First q received.
+[2026-07-13 17:52:45.319] [info] [Gimbal] read_thread stopped.
